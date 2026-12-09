@@ -1,20 +1,20 @@
 {
-  "name": "pytest_tinybird",
-  "package": "pytest-tinybird",
-  "version": "1.0.0",
-  "title": "مكتبة pytest_tinybird — مكتبة pytest_tinybird للغة APL للغة APL",
-  "description": "مكتبة pytest_tinybird للغة APL. كلمات عربية للغة APL تلف حزمة pytest_tinybird.",
-  "entry": "pytest_tinybird_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "pytest-tinybird"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "pytest_tinybird"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-pytest_tinybird"
+ "name": "pytest_tinybird",
+ "package": "pytest-tinybird",
+ "version": "1.0.0",
+ "title": "مكتبة pytest_tinybird للغة APL",
+ "description": "مكتبة pytest_tinybird للغة APL. كلمات عربية للغة APL تلف حزمة pytest_tinybird.",
+ "entry": "pytest_tinybird_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "pytest-tinybird"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "pytest_tinybird"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-pytest_tinybird"
 }
